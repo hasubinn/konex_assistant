@@ -1,4 +1,4 @@
-# konex_assistant
+# KONEX_assistant
 
 KONEX 업무를 돕는 Chrome 및 Microsoft Edge 확장 프로그램입니다. 현재 일반결의서와 법인카드 결의서의 제목·내용 초안 작성을 지원합니다.
 
